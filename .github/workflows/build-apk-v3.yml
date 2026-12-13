@@ -43,17 +43,18 @@ jobs:
           ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/28.2.13676358
         run: |
           zsh peanuts/scripts/ondevice-stage.sh "$RUNNER_TEMP/nxnative-work" all
-          
-      - name: Build APK
+
+      - name: Build Peanuts Native APK
         working-directory: android/app
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon \
+          ./gradlew --no-daemon --stacktrace \
+            -PnxApp=peanuts \
             -PnxPackStage="$RUNNER_TEMP/nxnative-work/stage" apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: peanuts-native-apk-v3
-          path: android/app/out/nxnative-android.apk
+          path: android/app/out/nxnative-android-peanuts.apk
           if-no-files-found: error
