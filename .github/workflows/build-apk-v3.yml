@@ -2,6 +2,9 @@ name: Build Peanuts Native APK v3
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - build/standalone-apk-fix
 
 permissions:
   contents: read
@@ -39,7 +42,7 @@ jobs:
         env:
           ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/28.2.13676358
         run: |
-          zsh android/ondevice/build.sh "$RUNNER_TEMP/nxnative-work" all
+          zsh peanuts/scripts/ondevice-stage.sh "$RUNNER_TEMP/nxnative-work" all
           
       - name: Build APK
         working-directory: android/app
