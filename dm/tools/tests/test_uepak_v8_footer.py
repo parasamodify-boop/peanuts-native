@@ -16,9 +16,9 @@ class PakV8Footer(unittest.TestCase):
         # UE 4.22 places the v8 magic 0xac bytes from EOF. Four method-name
         # slots are present; the reader's fifth slot is empty.
         footer = (
-            bytes(16) + b'\0' +
+            bytes(16) + b'\0' + bytes(4) +
             struct.pack('<IIQQ', uepak.PAK_MAGIC, 8, 0, 0) +
-            bytes(20) + methods + bytes(4)
+            bytes(20) + methods
         )
         self.assertEqual(len(footer), 0xac + 21)
         with io.BytesIO(footer) as f:
