@@ -39,13 +39,13 @@ jobs:
         env:
           ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/28.2.13676358
         run: |
-          sh peanuts/scripts/ondevice-stage.sh "$RUNNER_TEMP/nxnative-work" all
+          zsh -x peanuts/scripts/ondevice-stage.sh "$RUNNER_TEMP/nxnative-work" all
           
       - name: Build APK
         working-directory: android/app
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon \
+          ./gradlew --no-daemon --stacktrace --info \
             -PnxPackStage="$RUNNER_TEMP/nxnative-work/stage" apk
 
       - name: Upload APK
