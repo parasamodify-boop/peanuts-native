@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small gold R medallion overlaid at the lower-right of the in-app peanut logo. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#171717" android:strokeColor="#D6A64B" android:strokeWidth="2"
+        android:pathData="M82,82 m-20,0 a20,20 0,1 0,40 0 a20,20 0,1 0,-40 0" />
+    <path android:fillColor="#D6A64B"
+        android:pathData="M72,70 H81 C88,70 91,75 91,81 C91,86 88,89 84,91 L92,100 H84 L77,92 H77 V100 H72 Z M77,75 V87 H81 C84,87 86,85 86,81 C86,77 84,75 81,75 Z" />
+</vector>
