@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Peanuts Native initials: hand-drawn R and J in the red used by the reference icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFF2638"
+        android:strokeWidth="5.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M18,64 L17,42 Q17,39 20,38 L28,36 Q37,34 39,42 Q41,50 31,53 L20,56 M29,54 L38,63" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFF2638"
+        android:strokeWidth="5.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M81,31 L81,57 Q81,65 74,64 Q70,64 67,59" />
+</vector>
