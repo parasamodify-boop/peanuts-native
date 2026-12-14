@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Peanuts Native has no badge: the clean peanut. build.gradle adds src/variant-test/res (the "T" dot) to every build, the
-     Peanuts app too; this overlay overrides it by name with an empty one. -->
-<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-    <path android:fillColor="#00000000" android:pathData="M0,0h1v1h-1z" />
+<!-- Peanuts Native custom R badge: dark circular medallion with a gold R at the lower-right of the launcher mark. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#171717"
+        android:strokeColor="#D6A64B"
+        android:strokeWidth="2"
+        android:pathData="M82,61 m-20,0 a20,20 0,1 0,40 0 a20,20 0,1 0,-40 0" />
+    <path
+        android:fillColor="#D6A64B"
+        android:pathData="M72,49 H81 C88,49 91,54 91,60 C91,65 88,68 84,70 L92,79 H84 L77,71 H77 V79 H72 Z M77,54 V66 H81 C84,66 86,64 86,60 C86,56 84,54 81,54 Z" />
 </vector>
