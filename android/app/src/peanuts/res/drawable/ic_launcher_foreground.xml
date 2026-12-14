@@ -4,4 +4,5 @@
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item><inset android:drawable="@drawable/ic_banana_happy" android:inset="4%" /></item>
     <item android:drawable="@drawable/ic_launcher_badge" />
+    <item android:drawable="@drawable/ic_launcher_initials" />
 </layer-list>
