@@ -44,6 +44,9 @@ jobs:
         run: |
           zsh peanuts/scripts/ondevice-stage.sh "$RUNNER_TEMP/nxnative-work" all
 
+      - name: Generate app game catalog
+        run: python3 peanuts/scripts/games_catalog.py
+
       - name: Build Peanuts Native APK
         working-directory: android/app
         run: |
