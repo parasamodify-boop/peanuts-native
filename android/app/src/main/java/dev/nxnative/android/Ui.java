@@ -527,6 +527,7 @@ final class Ui {
         g.setShape(GradientDrawable.OVAL);
         g.setColor(0xFF1E5B3A);
         v.setBackground(g);
+        v.setForeground(c.getDrawable(R.drawable.ic_brand_r_badge));   // PEANUTS: gold R mark on the Home header logo
         v.setScaleType(ImageView.ScaleType.FIT_CENTER);
         v.setLayoutParams(new LinearLayout.LayoutParams(dp(c, sizeDp), dp(c, sizeDp)));
         v.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
