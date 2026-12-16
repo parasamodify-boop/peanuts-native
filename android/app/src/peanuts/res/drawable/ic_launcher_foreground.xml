@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Peanuts: the launcher icon's peanut (ic_banana_happy) smaller than the header's (inset 4 %), so it keeps room to the round mask's top and bottom, and the variant's badge
-     (src/variant-test). Replaces src/main's ic_launcher_foreground.xml, which layers the same two at full size. -->
+<!-- Castaña: original chestnut-and-leaf mark, held inside Android's adaptive-icon safe circle. -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item><inset android:drawable="@drawable/ic_banana_happy" android:inset="4%" /></item>
-    <item android:drawable="@drawable/ic_launcher_badge" />
+    <item
+        android:drawable="@drawable/castana_logo"
+        android:width="108dp"
+        android:height="108dp"
+        android:gravity="center" />
 </layer-list>

@@ -1,4 +1,4 @@
-name: Build Peanuts Native APK v3
+name: Build Castaña APK
 
 on:
   workflow_dispatch:
@@ -40,17 +40,20 @@ jobs:
           ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/28.2.13676358
         run: |
           zsh android/ondevice/build.sh "$RUNNER_TEMP/nxnative-work" all
-          
-      - name: Build APK
+
+      - name: Build Castaña APK
         working-directory: android/app
         run: |
           chmod +x gradlew
           ./gradlew --no-daemon \
+            -PnxApp=peanuts \
+            -PnxAppId=castana \
+            -PnxLabel='Castaña' \
             -PnxPackStage="$RUNNER_TEMP/nxnative-work/stage" apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: peanuts-native-apk-v3
+          name: castana-apk
           path: android/app/out/nxnative-android.apk
           if-no-files-found: error
