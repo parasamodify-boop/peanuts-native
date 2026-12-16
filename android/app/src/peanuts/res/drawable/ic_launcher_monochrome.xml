@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Peanuts: the themed launcher icon at the same size as ic_launcher_foreground.xml (the peanut inset 4 %), with the variant's badge -->
+<!-- Castaña: monochrome silhouette for themed Android launcher icons. -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item><inset android:drawable="@drawable/ic_banana_happy_mono" android:inset="4%" /></item>
-    <item android:drawable="@drawable/ic_launcher_badge_mono" />
+    <item
+        android:drawable="@drawable/castana_logo_mono"
+        android:width="108dp"
+        android:height="108dp"
+        android:gravity="center" />
 </layer-list>
