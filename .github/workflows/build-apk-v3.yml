@@ -41,6 +41,14 @@ jobs:
         run: |
           zsh android/ondevice/build.sh "$RUNNER_TEMP/nxnative-work" all
 
+      - name: Build Peanuts pack worker extensions
+        env:
+          ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/28.2.13676358
+        run: |
+          sh dm/peanuts/pack_worker/build.sh \
+            "$RUNNER_TEMP/nxnative-work/stage" \
+            "$RUNNER_TEMP/nxnative-work/py/prefix/include/python3.14"
+
       - name: Build Castaña APK
         working-directory: android/app
         run: |
